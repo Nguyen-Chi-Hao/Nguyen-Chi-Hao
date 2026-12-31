@@ -10,7 +10,7 @@
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=Nguyen-Chi-Hao&color=11d452&style=for-the-badge" alt="Visitor Badge" /></p>
 
-<p align="center">## 👨‍💻 About Me
+<h2 align="center">👨‍💻 About Me</h2>
 
 Hello, and welcome to my GitHub profile. My name is Nguyen Chi Hao, and I am a dedicated Full-Stack Developer driven by a passion for building robust, scalable, and user-centric software solutions. I specialize in bridging the gap between elegant front-end interfaces and efficient back-end architectures, ensuring seamless digital experiences from inception to deployment.
 
