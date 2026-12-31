@@ -3,9 +3,9 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=11D452&center=true&vCenter=true&width=480&lines=Full-Stack%20Developer;Always%20building%20something%20new" alt="Typing SVG" /></p>
 
 <p align="center">
-[<img src="https://img.shields.io/badge/GitHub-102216?style=for-the-badge&logo=github&logoColor=11d452"/>](https://github.com/Nguyen-Chi-Hao)
-[<img src="https://img.shields.io/badge/Email-102216?style=for-the-badge&logo=gmail&logoColor=11d452"/>](mailto:nguyenchihao3102006@gmail.com)
-<img src="https://img.shields.io/badge/Discord-102216?style=for-the-badge&logo=discord&logoColor=11d452" alt="Discord"/>
+  <a href="https://github.com/Nguyen-Chi-Hao"><img src="https://img.shields.io/badge/GitHub-102216?style=for-the-badge&logo=github&logoColor=11d452" alt="GitHub"/></a>
+  <a href="mailto:nguyenchihao3102006@gmail.com"><img src="https://img.shields.io/badge/Email-102216?style=for-the-badge&logo=gmail&logoColor=11d452" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Discord-102216?style=for-the-badge&logo=discord&logoColor=11d452" alt="Discord"/>
 </p>
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=Nguyen-Chi-Hao&color=11d452&style=for-the-badge" alt="Visitor Badge" /></p>
